@@ -1,0 +1,42 @@
+{
+  "paintcontrol": {
+    "path": "data/paintcontrol-additional-features.csv",
+    "blob": "4219f031ba9f7f1f8c785ea080b73d0acafd8817",
+    "rows": 25594
+  },
+  "iofrol": {
+    "path": "data/iofrol-additional-features.csv",
+    "blob": "93a5880c7fad4afcf6f6685eef0b3dd6d519126d",
+    "rows": 32260
+  },
+  "codec": {
+    "path": "data/Commons_codec.csv",
+    "blob": "df124848b8a28fd38d3117da80ebd926462421ec",
+    "rows": 3170
+  },
+  "compress": {
+    "path": "data/Commons_compress.csv",
+    "blob": "3c2d90e17f6b5443f14c0d0c9a27049f298daaae",
+    "rows": 10741
+  },
+  "imaging": {
+    "path": "data/Commons_imaging.csv",
+    "blob": "522148690fe0d7c2225ee7f2fff55cb042f9bfe7",
+    "rows": 4891
+  },
+  "io": {
+    "path": "data/Commons_io.csv",
+    "blob": "1449f4ee21de61975903594249a0b9fc4fd5108e",
+    "rows": 5317
+  },
+  "lang": {
+    "path": "data/Commons_lang.csv",
+    "blob": "71fed932c3c0cc64236a7b9acb119f7d6a886642",
+    "rows": 11239
+  },
+  "math": {
+    "path": "data/Commons_math.csv",
+    "blob": "a8c73e960b2a0283199d1cf0987278ee1777a913",
+    "rows": 3929
+  }
+}
